@@ -1,0 +1,160 @@
+{
+  "data_quality": {
+    "rows": 90189,
+    "unique_users": 90189,
+    "missing_values": 0,
+    "arms": {
+      "gate_30": 44700,
+      "gate_40": 45489
+    },
+    "zero_round_players": {
+      "gate_30": 0.043333333333333335,
+      "gate_40": 0.04521972344962518
+    },
+    "max_rounds": 49854,
+    "top_outlier_user": 6390605,
+    "retention7_without_retention1": 3599,
+    "srm": {
+      "chi2": 6.9024049496058275,
+      "p_value": 0.008607987810836243,
+      "share_control": 0.49562585237667567
+    },
+    "srm_flag": false
+  },
+  "power": {
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "baseline_retention_7": 0.19020134228187918,
+    "planning_mde_abs": 0.01,
+    "n_per_arm_needed_for_planning_mde": 24660,
+    "n_per_arm_needed_for_half_mde": 97682,
+    "n_per_arm_actual_min": 44700,
+    "mde_at_actual_n_retention_7": 0.007408786127732895,
+    "mde_at_actual_n_retention_1": 0.009328017715085651,
+    "power_at_planning_mde_actual_n": 0.9650087896253419
+  },
+  "metrics": {
+    "retention_7": {
+      "control_rate": 0.19020134228187918,
+      "treatment_rate": 0.18200004396667327,
+      "control_ci": [
+        0.18658979684366292,
+        0.19386613051747012
+      ],
+      "treatment_ci": [
+        0.17848120097823006,
+        0.18557259139286592
+      ],
+      "diff_abs": -0.008201298315205913,
+      "diff_ci": [
+        -0.013281940871914826,
+        -0.0031213026887613
+      ],
+      "rel_lift": -0.043119034896460164,
+      "z": -3.164358912748191,
+      "p_value": 0.0015542499756143289,
+      "permutation_p": 0.0015974960062599844,
+      "bootstrap_ci": [
+        -0.01327754607980306,
+        -0.003136707436166069
+      ],
+      "bayes": {
+        "prob_treatment_better": 0.000805,
+        "expected_loss_ship_treatment": 0.008199415374620845,
+        "expected_loss_keep_control": 5.860062988759145e-07,
+        "diff_mean": -0.008198829368321966,
+        "credible_interval_95": [
+          -0.013284083627732195,
+          -0.0031135525169272696
+        ]
+      },
+      "p_holm": 0.004662749926842987
+    },
+    "retention_1": {
+      "control_rate": 0.4481879194630872,
+      "treatment_rate": 0.44228274967574577,
+      "control_ci": [
+        0.44358236514774474,
+        0.45280237833639625
+      ],
+      "treatment_ci": [
+        0.43772374727049607,
+        0.44685149948007
+      ],
+      "diff_abs": -0.005905169787341458,
+      "diff_ci": [
+        -0.012391904992707325,
+        0.000582095069752226
+      ],
+      "rel_lift": -0.01317565585974659,
+      "z": -1.7840862247974725,
+      "p_value": 0.07440965529691913,
+      "permutation_p": 0.07503481241296897,
+      "bootstrap_ci": [
+        -0.012398039108503385,
+        0.0005682914196676415
+      ],
+      "bayes": {
+        "prob_treatment_better": 0.0372175,
+        "expected_loss_ship_treatment": 0.005948034800406657,
+        "expected_loss_keep_control": 4.899246861615039e-05,
+        "diff_mean": -0.005899042331790509,
+        "credible_interval_95": [
+          -0.012361302321772362,
+          0.0005819799248943407
+        ]
+      },
+      "p_holm": 0.1004176154408851
+    },
+    "sum_gamerounds": {
+      "control_mean": 52.45626398210291,
+      "treatment_mean": 51.29877552814966,
+      "control_median": 17.0,
+      "treatment_median": 16.0,
+      "welch": {
+        "diff_means": -1.157488453953249,
+        "t": -0.8854374331270672,
+        "p_value": 0.37592438409326223
+      },
+      "mann_whitney": {
+        "u": 1009027049.5,
+        "p_value": 0.05020880772044255,
+        "prob_superiority": 0.49623671809341224
+      },
+      "bootstrap_mean_diff_ci": [
+        -4.097018319459483,
+        0.9688683961282215
+      ],
+      "bootstrap_median_diff_ci": [
+        -1.0,
+        0.0
+      ],
+      "welch_without_top_outlier": {
+        "diff_means": -0.04333503360787461,
+        "t": -0.06337426312892294,
+        "p_value": 0.9494686215464458
+      },
+      "welch_on_log1p": {
+        "diff_means": -0.018168568621439896,
+        "t": -1.8142456692998266,
+        "p_value": 0.06964323357674272
+      },
+      "p_value": 0.05020880772044255,
+      "p_holm": 0.1004176154408851
+    }
+  },
+  "decision": {
+    "rule_margin": -0.005,
+    "outcome": "keep_gate_30",
+    "players_per_100k_installs": {
+      "point": -820.1298315205913,
+      "low": -1328.1940871914826,
+      "high": -312.13026887613
+    }
+  },
+  "srm_balanced_subsample": {
+    "median_p": 0.001611279416810658,
+    "share_p_below_0.05": 1.0,
+    "median_diff": -0.008210290827740468
+  }
+}
